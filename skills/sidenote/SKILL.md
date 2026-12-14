@@ -45,7 +45,7 @@ Skip casual chat, quick lookups, sensitive or urgent situations, minor revisions
 
 Append to the chat reply only, after the completed answer:
 
-✎ **Sidenote:** [Feature and concrete benefit or next step.]
+**sidenote:** [Feature and concrete benefit or next step.]
 
 Use one or two short sentences, preferably under 35 words. Name the actual feature and explain how it helps with this task. Include a verified UI path, command, or official documentation link when useful. If availability is uncertain, qualify it clearly or omit the note.
 
@@ -63,4 +63,8 @@ Illustrative only; verify that the named capability applies to the current host 
 
 ## 5. When asked directly
 
-If the user asks what features could help, answer directly with relevant, verified capabilities and how to use them. The occasional-note limit does not apply to explicit requests. Do not add an unsolicited end-of-session recap.
+If the user asks what features could help, answer directly with relevant, verified capabilities and how to use them. The occasional-note limit does not apply to explicit requests. 
+
+## 6. Session recap
+
+When the user clearly ends a substantive working session, and has not opted out, add a brief **schole learning recap** summarizing up to three relevant platform capabilities discovered or used during the session. Include only concrete, verified takeaways. Skip the recap if there is nothing useful to summarize. Do not add it to ordinary turns.
