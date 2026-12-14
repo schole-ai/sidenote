@@ -57,7 +57,7 @@ For example:
 - **Platform-aware.** Recommendations reflect the host, available tools, and current product capabilities.
 - **Relevant.** Discover features through real work, not generic prompting tips.
 - **Quiet.** Roughly one short note every five working turns, only when useful.
-- **Entertaining.** Dry humor about the workflow, never at the user's expense.
+- **Entertaining.** Discover advanced workflows through short, natural suggestions; no forced jokes.
 - **Actionable.** A concrete feature and how it helps, with a verified link or command when useful.
 - **Optional.** Say `no sidenotes` to disable notes for the session.
 
