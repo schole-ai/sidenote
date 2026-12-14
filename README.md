@@ -2,9 +2,9 @@
 
 **AI should teach you how to use AI better.**
 
-Sidenote is a lightweight [Claude skill](skills/sidenote/SKILL.md) that helps you improve how you work with AI agents—while you do your actual work. It occasionally adds a short, specific observation to a normal response, without interrupting the task.
+Sidenote is a lightweight agent skill that helps you discover useful AI features while you work. It identifies your platform and occasionally suggests a capability that could save you time or improve your workflow.
 
-Built by [Scholé](https://schole.ai). No dependencies, configuration, or network calls.
+Built by [Scholé](https://schole.ai).
 
 ## Install
 
@@ -16,41 +16,38 @@ mkdir -p ~/.claude/skills
 cp -r sidenote/skills/sidenote ~/.claude/skills/
 ```
 
-For a single project, copy `skills/sidenote` into `.claude/skills/` instead.
+For project-only installation, copy `skills/sidenote` into `.claude/skills/`.
 
-**Claude.ai / Claude Desktop**
+**Other platforms**
 
-Add [`skills/sidenote/SKILL.md`](skills/sidenote/SKILL.md) as a custom skill where supported.
+Use [SKILL.md](skills/sidenote/SKILL.md) as a custom skill or instruction file where supported. Installation and available features vary by platform.
 
 ## How it works
 
-Work with Claude as usual. About once every five substantive turns, when there is something useful to learn, Sidenote may add a brief note **after** the answer:
+Work with your AI as usual. When a relevant feature could make your workflow easier, Sidenote adds a short note after the answer.
 
-> ✎ **Sidenote:** “A deck” describes the format, not the goal. “Twelve slides to help a CLO decide whether to book a pilot” gives me a reason to cut or keep each slide.
+| You're doing… | Sidenote might suggest… |
+| --- | --- |
+| Uploading the same documents repeatedly | Connect Google Drive to access the files directly. |
+| Requesting the same research every week | Schedule it as a recurring task. |
+| Repeating a coding workflow | Save it as a reusable skill. |
+| Re-explaining project background | Keep reference files and instructions in a project. |
 
-Sidenote helps you learn to:
+Suggestions depend on your actual platform and available features.
 
-- **Set the goal:** Explain what success looks like and for whom.
-- **Share context:** Provide the files, constraints, and decisions the agent cannot see.
-- **Define autonomy:** Clarify what the agent can decide and when it should stop.
-- **Review critically:** Check generated claims and assumptions before shipping.
-- **Iterate precisely:** Point out what is wrong and preserve what already works.
+## Design
 
-Notes are grounded in the work you just did—not generic prompting advice. When you end a substantial session, Sidenote can also give a short recap of what worked and one improvement to try.
+- **Platform-aware.** Recommendations reflect the host, available tools, and current product capabilities.
+- **Relevant.** Discover features through real work, not generic prompting tips.
+- **Quiet.** Roughly one short note every five working turns, only when useful.
+- **Actionable.** A concrete feature and how it helps, with a verified link or command when useful.
+- **Optional.** Say `no sidenotes` to disable notes for the session.
 
-## Designed to stay out of the way
-
-- **Your task comes first.** Sidenote does not change the requested work.
-- **Quiet by default.** No notes for quick lookups, casual conversation, sensitive moments, or when the answer already makes the point.
-- **No nagging.** Notes are occasional, short, and avoid repeating the same advice.
-- **You are in control.** Say `no sidenotes` or `just do it` to turn off coaching for the session.
-- **Chat only.** Notes do not appear in generated files, documents, or messages sent on your behalf.
-
-For the full behavior and examples, see [the skill definition](skills/sidenote/SKILL.md).
+No additional software dependencies. The skill may consult current official documentation using the host's available tools.
 
 ## Contributing
 
-Suggestions and pull requests are welcome, especially examples where coaching was unhelpful, intrusive, or missing when it could have helped. See [`skills/sidenote/SKILL.md`](skills/sidenote/SKILL.md).
+The entire skill lives in [`skills/sidenote/SKILL.md`](skills/sidenote/SKILL.md). Contributions with useful feature-discovery examples are welcome.
 
 ## License
 
