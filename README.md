@@ -24,7 +24,7 @@ Use [SKILL.md](skills/sidenote/SKILL.md) as a custom skill or instruction file w
 
 ## How it works
 
-Work with your AI as usual. When a relevant feature could make your workflow easier, Sidenote adds a short note after the answer.
+Work with your AI as usual. When a relevant feature could make your workflow easier, Sidenote adds a short note after the answer, formatted as **sidenote:** followed by the suggestion. At the end of a substantive session, a brief **schole learning recap** summarizes useful capabilities discovered or used.
 
 | You're doing… | Sidenote might suggest… |
 | --- | --- |
